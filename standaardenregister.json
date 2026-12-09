@@ -1317,12 +1317,12 @@
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-zwangerschapsregistratie",
     "configuration": "impl-zwangerschapsregistratie.json",
-    "rebuild": 1
+    "rebuild": 2
   },
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-zwangerschapsregistratie",
     "configuration": "voc-zwangerschapsregistratie.json",
-    "rebuild": 1
+    "rebuild": 2
   },
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenvignetregistratie",
