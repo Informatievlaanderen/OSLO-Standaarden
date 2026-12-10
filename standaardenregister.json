@@ -310,6 +310,16 @@
     "rebuild": 1
   },
   {
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-persoon",
+    "configuration": "impl-magda-persoon-config.json",
+    "rebuild": 1
+  },
+  {
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-persoon",
+    "configuration": "voc-magda-persoon-config.json",
+    "rebuild": 1
+  },
+  {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-weg",
     "configuration": "voc-weg-config.json",
     "rebuild": 1
