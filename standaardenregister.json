@@ -1297,17 +1297,17 @@
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-trajectcontrole",
     "configuration": "impl-voertuigregistraties-im.json",
-    "rebuild": 5
+    "rebuild": 6
   },
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-trajectcontrole",
     "configuration": "voc-voertuigregistraties-im.json",
-    "rebuild": 5
+    "rebuild": 6
   },
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-trajectcontrole",
     "configuration": "voc-voertuigregistraties.json",
-    "rebuild": 5
+    "rebuild": 6
   },
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-landbouwgebruiksperceel",
