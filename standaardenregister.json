@@ -1312,17 +1312,17 @@
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-landbouwgebruiksperceel",
     "configuration": "impl-landbouwgebruiksperceel.json",
-    "rebuild": 3
+    "rebuild": 5
   },
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-landbouwgebruiksperceel",
     "configuration": "voc-landbouwgebruiksperceel.json",
-    "rebuild": 3
+    "rebuild": 5
   },
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-landbouwgebruiksperceel",
     "configuration": "voc-gebruiksperceel.json",
-    "rebuild": 4
+    "rebuild": 5
   },
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-zwangerschapsregistratie",
