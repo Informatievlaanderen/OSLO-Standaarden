@@ -311,13 +311,13 @@
   },
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-persoon",
-    "configuration": "impl-magda-persoon-config.json",
-    "rebuild": 1
+    "configuration": "im-persoon-magda-config.json",
+    "rebuild": 2
   },
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-persoon",
-    "configuration": "voc-magda-persoon-config.json",
-    "rebuild": 1
+    "configuration": "voc-persoon-magda-config.json",
+    "rebuild": 2
   },
   {
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-weg",
