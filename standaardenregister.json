@@ -1353,5 +1353,20 @@
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenvignetregistratie",
     "configuration": "voc-voertuigkenmerken.json",
     "rebuild": 1
+  },
+  {
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-basisregisters-changefeeds",
+    "configuration": "impl-basisregisters-changefeeds.json",
+    "rebuild": 1
+  },
+  {
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-basisregisters-changefeeds",
+    "configuration": "voc-basisregisters-changefeeds.json",
+    "rebuild": 1
+  },
+  {
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-basisregisters-changefeeds",
+    "configuration": "impl-cloudeventsld.json",
+    "rebuild": 1
   }
 ]
